@@ -2,5 +2,5 @@ Welcome to the wiki for Hurricane Maria Mortality Study (NEJM online, Kishore et
 
 Here you can find:
 
-1) FAQs
-2) Clarifications
+1) Response to Inquiries
+2) FAQs
